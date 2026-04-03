@@ -1,0 +1,88 @@
+{
+  "categories": [
+    {
+      "id": "pricing",
+      "name": "Pricing & Payment",
+      "issues": [
+        {"code": "P-001", "title": "Ambiguous royalty calculation basis", "severity": "HIGH", "description": "Royalty based on wellhead vs point of sale — flag if wellhead-based or ambiguous.", "applicable_contract_types": ["lease", "crude_oil_psa", "gas_gathering", "other"], "applicable_clause_types": ["royalty", "pricing", "payment"]},
+        {"code": "P-002", "title": "Undefined or vague pricing index", "severity": "HIGH", "description": "Contract Price references a publication/index that is not clearly specified.", "applicable_contract_types": ["naesb", "isda", "crude_oil_psa", "gas_gathering", "other"], "applicable_clause_types": ["pricing", "payment"]},
+        {"code": "P-003", "title": "Missing price adjustment mechanism", "severity": "MEDIUM", "description": "No mechanism for price reopener or market-based adjustment for long-term contracts.", "applicable_contract_types": ["naesb", "lease", "crude_oil_psa", "joa", "other"], "applicable_clause_types": ["pricing"]},
+        {"code": "P-004", "title": "Unclear cost deduction provisions", "severity": "HIGH", "description": "Post-production costs (transport, processing, marketing) deductible without caps.", "applicable_contract_types": ["lease", "crude_oil_psa", "gas_gathering", "other"], "applicable_clause_types": ["pricing", "royalty", "payment"]},
+        {"code": "P-005", "title": "Payment timing misalignment", "severity": "MEDIUM", "description": "Payment due dates that don't align with industry standard (e.g. 25th of month following delivery).", "applicable_contract_types": ["naesb", "crude_oil_psa", "gas_gathering", "other"], "applicable_clause_types": ["payment", "pricing"]},
+        {"code": "P-006", "title": "Missing netting provisions", "severity": "MEDIUM", "description": "No netting of mutual obligations, increasing settlement risk.", "applicable_contract_types": ["naesb", "isda", "other"], "applicable_clause_types": ["pricing", "payment", "performance_obligation"]}
+      ]
+    },
+    {
+      "id": "delivery",
+      "name": "Performance & Delivery",
+      "issues": [
+        {"code": "D-001", "title": "Vague delivery point definition", "severity": "HIGH", "description": "Delivery Point(s) not precisely defined with pipeline/meter specifics.", "applicable_contract_types": ["naesb", "crude_oil_psa", "gas_gathering", "other"], "applicable_clause_types": ["delivery", "quantity"]},
+        {"code": "D-002", "title": "Missing quantity tolerance", "severity": "MEDIUM", "description": "No tolerance band for delivery quantity variations.", "applicable_contract_types": ["naesb", "crude_oil_psa", "gas_gathering", "other"], "applicable_clause_types": ["quantity", "delivery"]},
+        {"code": "D-003", "title": "Unclear Firm vs Interruptible designation", "severity": "HIGH", "description": "Contract doesn't clearly specify if obligations are Firm or Interruptible.", "applicable_contract_types": ["naesb", "gas_gathering", "other"], "applicable_clause_types": ["delivery", "performance_obligation"]},
+        {"code": "D-004", "title": "Inadequate performance standard", "severity": "MEDIUM", "description": "Neither Cover Standard nor Spot Price Standard clearly elected for breach remedies.", "applicable_contract_types": ["naesb", "other"], "applicable_clause_types": ["performance_obligation", "default"]},
+        {"code": "D-005", "title": "Missing quality specifications", "severity": "MEDIUM", "description": "Gas quality (BTU, H2S) or crude quality (API gravity, sulfur) not specified.", "applicable_contract_types": ["naesb", "crude_oil_psa", "gas_gathering", "other"], "applicable_clause_types": ["delivery", "representations"]}
+      ]
+    },
+    {
+      "id": "credit",
+      "name": "Credit & Collateral",
+      "issues": [
+        {"code": "C-001", "title": "No credit support / collateral provisions", "severity": "HIGH", "description": "No CSA or collateral mechanism despite material exposure.", "applicable_contract_types": ["naesb", "isda", "crude_oil_psa", "other"], "applicable_clause_types": ["credit_support", "representations"]},
+        {"code": "C-002", "title": "Inadequate assurance of performance", "severity": "HIGH", "description": "No right to demand adequate assurance when counterparty creditworthiness declines.", "applicable_contract_types": ["naesb", "isda", "other"], "applicable_clause_types": ["credit_support", "default"]},
+        {"code": "C-003", "title": "Missing mark-to-market margining", "severity": "MEDIUM", "description": "No mechanism for periodic margin calls on net exposure.", "applicable_contract_types": ["isda", "naesb", "other"], "applicable_clause_types": ["credit_support"]},
+        {"code": "C-004", "title": "Weak cross-default provisions", "severity": "HIGH", "description": "Events of default don't include cross-default to other agreements.", "applicable_contract_types": ["isda", "naesb", "other"], "applicable_clause_types": ["default", "termination"]},
+        {"code": "C-005", "title": "No threshold for credit support", "severity": "MEDIUM", "description": "Independent Amount or Threshold not specified in CSA.", "applicable_contract_types": ["isda", "other"], "applicable_clause_types": ["credit_support"]}
+      ]
+    },
+    {
+      "id": "termination",
+      "name": "Termination & Default",
+      "issues": [
+        {"code": "T-001", "title": "Overly broad HBP clause", "severity": "HIGH", "description": "Held by Production clause with no minimum production threshold.", "applicable_contract_types": ["lease", "joa", "other"], "applicable_clause_types": ["termination", "defined_terms"]},
+        {"code": "T-002", "title": "Missing early termination damages", "severity": "HIGH", "description": "Early Termination Damages not elected (e.g. NAESB Section 10.3).", "applicable_contract_types": ["naesb", "other"], "applicable_clause_types": ["termination"]},
+        {"code": "T-003", "title": "Vague Events of Default", "severity": "MEDIUM", "description": "Default triggers not comprehensive (non-payment, non-delivery, misrepresentation, merger, bankruptcy).", "applicable_contract_types": ["isda", "naesb", "other"], "applicable_clause_types": ["default", "termination"]},
+        {"code": "T-004", "title": "No cure period for defaults", "severity": "MEDIUM", "description": "No grace period before termination rights trigger.", "applicable_contract_types": ["naesb", "isda", "lease", "other"], "applicable_clause_types": ["default", "termination"]},
+        {"code": "T-005", "title": "Missing setoff rights", "severity": "MEDIUM", "description": "No right to setoff amounts owed against amounts due.", "applicable_contract_types": ["isda", "naesb", "other"], "applicable_clause_types": ["termination", "default", "payment"]},
+        {"code": "T-006", "title": "Unclear termination mechanics", "severity": "MEDIUM", "description": "No defined process for termination notice, damages calculation, and final settlement.", "applicable_contract_types": ["naesb", "isda", "lease", "joa", "other"], "applicable_clause_types": ["termination"]}
+      ]
+    },
+    {
+      "id": "force_majeure",
+      "name": "Force Majeure & Risk Allocation",
+      "issues": [
+        {"code": "F-001", "title": "Narrow FM definition", "severity": "HIGH", "description": "FM events list doesn't include modern risks (cyber, pandemic, sanctions).", "applicable_contract_types": ["naesb", "isda", "lease", "crude_oil_psa", "gas_gathering", "joa", "other"], "applicable_clause_types": ["force_majeure"]},
+        {"code": "F-002", "title": "Missing reasonable endeavours obligation", "severity": "MEDIUM", "description": "No requirement for FM-claiming party to mitigate.", "applicable_contract_types": ["naesb", "isda", "other"], "applicable_clause_types": ["force_majeure"]},
+        {"code": "F-003", "title": "No FM notice requirement", "severity": "MEDIUM", "description": "No obligation to notify counterparty of FM event within specified timeframe.", "applicable_contract_types": ["naesb", "isda", "other"], "applicable_clause_types": ["force_majeure", "notices"]},
+        {"code": "F-004", "title": "Missing FM termination right", "severity": "MEDIUM", "description": "No right to terminate if FM persists beyond a threshold period.", "applicable_contract_types": ["naesb", "isda", "other"], "applicable_clause_types": ["force_majeure", "termination"]},
+        {"code": "F-005", "title": "FM excuses payment obligations", "severity": "HIGH", "description": "FM clause improperly excuses payment obligations (should only excuse delivery/receipt).", "applicable_contract_types": ["isda", "naesb", "other"], "applicable_clause_types": ["force_majeure", "payment"]},
+        {"code": "F-006", "title": "No sanctions/embargo clause", "severity": "MEDIUM", "description": "Missing separate sanctions compliance provision.", "applicable_contract_types": ["naesb", "isda", "crude_oil_psa", "other"], "applicable_clause_types": ["sanctions", "representations", "force_majeure"]}
+      ]
+    },
+    {
+      "id": "legal",
+      "name": "Legal & Regulatory",
+      "issues": [
+        {"code": "L-001", "title": "Missing governing law", "severity": "HIGH", "description": "No choice of law provision.", "applicable_contract_types": ["naesb", "isda", "lease", "joa", "crude_oil_psa", "gas_gathering", "other"], "applicable_clause_types": ["governing_law"]},
+        {"code": "L-002", "title": "Unfavorable dispute resolution", "severity": "MEDIUM", "description": "Mandatory arbitration in unfavorable jurisdiction.", "applicable_contract_types": ["naesb", "isda", "lease", "other"], "applicable_clause_types": ["dispute_resolution"]},
+        {"code": "L-003", "title": "Missing regulatory compliance warranty", "severity": "MEDIUM", "description": "No warranty of compliance with applicable regulations (CFTC, FERC, environmental).", "applicable_contract_types": ["naesb", "isda", "lease", "joa", "other"], "applicable_clause_types": ["representations"]},
+        {"code": "L-004", "title": "No confidentiality provisions", "severity": "LOW", "description": "Confidentiality not elected or not addressed.", "applicable_contract_types": ["naesb", "isda", "joa", "other"], "applicable_clause_types": ["confidentiality"]},
+        {"code": "L-005", "title": "Missing audit rights", "severity": "MEDIUM", "description": "No right to audit counterparty's books, records, and measurements.", "applicable_contract_types": ["naesb", "lease", "crude_oil_psa", "other"], "applicable_clause_types": ["audit_rights"]},
+        {"code": "L-006", "title": "Weak indemnification", "severity": "MEDIUM", "description": "One-sided or missing indemnification provisions.", "applicable_contract_types": ["lease", "joa", "naesb", "other"], "applicable_clause_types": ["indemnification"]},
+        {"code": "L-007", "title": "No limitation of liability", "severity": "MEDIUM", "description": "Missing cap on liability or exclusion of consequential damages.", "applicable_contract_types": ["naesb", "isda", "joa", "other"], "applicable_clause_types": ["limitation_of_liability"]},
+        {"code": "L-008", "title": "Missing insurance requirements", "severity": "MEDIUM", "description": "No requirement for operator to maintain insurance coverage.", "applicable_contract_types": ["lease", "joa", "gas_gathering", "other"], "applicable_clause_types": ["insurance"]}
+      ]
+    },
+    {
+      "id": "structural",
+      "name": "Structural & Drafting",
+      "issues": [
+        {"code": "S-001", "title": "Undefined terms used in contract", "severity": "HIGH", "description": "Terms used in the body that are not defined in the definitions section.", "applicable_contract_types": ["naesb", "isda", "lease", "joa", "crude_oil_psa", "gas_gathering", "other"], "applicable_clause_types": ["defined_terms"]},
+        {"code": "S-002", "title": "Inconsistent defined terms", "severity": "HIGH", "description": "Same term defined differently in different sections.", "applicable_contract_types": ["naesb", "isda", "lease", "other"], "applicable_clause_types": ["defined_terms"]},
+        {"code": "S-003", "title": "Missing standard sections", "severity": "MEDIUM", "description": "Key sections from NAESB/ISDA template omitted without replacement.", "applicable_contract_types": ["naesb", "isda", "other"], "applicable_clause_types": ["entire_agreement", "amendments"]},
+        {"code": "S-004", "title": "Conflicting provisions", "severity": "HIGH", "description": "Two clauses that contradict each other.", "applicable_contract_types": ["naesb", "isda", "lease", "joa", "other"], "applicable_clause_types": ["defined_terms", "termination", "pricing"]},
+        {"code": "S-005", "title": "Missing entire agreement / merger clause", "severity": "LOW", "description": "No provision stating the contract constitutes the entire agreement.", "applicable_contract_types": ["naesb", "isda", "lease", "other"], "applicable_clause_types": ["entire_agreement"]},
+        {"code": "S-006", "title": "Unclear amendment procedures", "severity": "MEDIUM", "description": "No specification of how the contract can be amended (should require written consent).", "applicable_contract_types": ["naesb", "isda", "lease", "joa", "other"], "applicable_clause_types": ["amendments"]}
+      ]
+    }
+  ]
+}

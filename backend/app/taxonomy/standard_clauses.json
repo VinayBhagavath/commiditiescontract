@@ -1,0 +1,71 @@
+{
+  "naesb": [
+    {"name": "Performance Obligation (Cover/Spot Price)", "clause_type": "performance_obligation", "required": true},
+    {"name": "Force Majeure", "clause_type": "force_majeure", "required": true},
+    {"name": "Credit Support / Adequate Assurance", "clause_type": "credit_support", "required": true},
+    {"name": "Early Termination Damages", "clause_type": "termination", "required": true},
+    {"name": "Netting", "clause_type": "pricing", "required": false},
+    {"name": "Confidentiality", "clause_type": "confidentiality", "required": false},
+    {"name": "Audit Rights", "clause_type": "audit_rights", "required": false},
+    {"name": "Governing Law", "clause_type": "governing_law", "required": true},
+    {"name": "Limitation of Liability", "clause_type": "limitation_of_liability", "required": false},
+    {"name": "Indemnification", "clause_type": "indemnification", "required": false},
+    {"name": "Sanctions/Embargo", "clause_type": "sanctions", "required": false}
+  ],
+  "isda": [
+    {"name": "Events of Default", "clause_type": "default", "required": true},
+    {"name": "Termination Events", "clause_type": "termination", "required": true},
+    {"name": "Credit Support Annex", "clause_type": "credit_support", "required": true},
+    {"name": "Cross-Default", "clause_type": "default", "required": true},
+    {"name": "Adequate Assurance", "clause_type": "credit_support", "required": true},
+    {"name": "Setoff", "clause_type": "termination", "required": false},
+    {"name": "Netting", "clause_type": "pricing", "required": false},
+    {"name": "Force Majeure", "clause_type": "force_majeure", "required": true},
+    {"name": "Governing Law", "clause_type": "governing_law", "required": true},
+    {"name": "Sanctions", "clause_type": "sanctions", "required": true},
+    {"name": "Mark-to-Market Margining", "clause_type": "credit_support", "required": false}
+  ],
+  "lease": [
+    {"name": "Royalty & Pricing Basis", "clause_type": "royalty", "required": true},
+    {"name": "Held by Production", "clause_type": "termination", "required": true},
+    {"name": "Post-Production Costs", "clause_type": "pricing", "required": true},
+    {"name": "Environmental Compliance", "clause_type": "representations", "required": true},
+    {"name": "Regulatory Compliance", "clause_type": "representations", "required": true},
+    {"name": "Indemnification", "clause_type": "indemnification", "required": true},
+    {"name": "Insurance", "clause_type": "insurance", "required": true},
+    {"name": "Assignment", "clause_type": "amendments", "required": false},
+    {"name": "Force Majeure", "clause_type": "force_majeure", "required": true},
+    {"name": "Governing Law", "clause_type": "governing_law", "required": true}
+  ],
+  "joa": [
+    {"name": "Work Program & Budget", "clause_type": "performance_obligation", "required": true},
+    {"name": "Operator Powers", "clause_type": "representations", "required": true},
+    {"name": "Default & Remedies", "clause_type": "default", "required": true},
+    {"name": "Insurance", "clause_type": "insurance", "required": true},
+    {"name": "Indemnification", "clause_type": "indemnification", "required": true},
+    {"name": "Dispute Resolution", "clause_type": "dispute_resolution", "required": true},
+    {"name": "Governing Law", "clause_type": "governing_law", "required": true}
+  ],
+  "crude_oil_psa": [
+    {"name": "Delivery & Quality", "clause_type": "delivery", "required": true},
+    {"name": "Pricing & Payment", "clause_type": "pricing", "required": true},
+    {"name": "Credit Support", "clause_type": "credit_support", "required": false},
+    {"name": "Force Majeure", "clause_type": "force_majeure", "required": true},
+    {"name": "Termination", "clause_type": "termination", "required": true},
+    {"name": "Governing Law", "clause_type": "governing_law", "required": true}
+  ],
+  "gas_gathering": [
+    {"name": "Gathering & Processing Terms", "clause_type": "delivery", "required": true},
+    {"name": "Quality Specifications", "clause_type": "delivery", "required": true},
+    {"name": "Pricing & Fees", "clause_type": "pricing", "required": true},
+    {"name": "Force Majeure", "clause_type": "force_majeure", "required": true},
+    {"name": "Termination", "clause_type": "termination", "required": true},
+    {"name": "Governing Law", "clause_type": "governing_law", "required": true}
+  ],
+  "other": [
+    {"name": "Governing Law", "clause_type": "governing_law", "required": true},
+    {"name": "Force Majeure", "clause_type": "force_majeure", "required": false},
+    {"name": "Termination", "clause_type": "termination", "required": false},
+    {"name": "Payment", "clause_type": "payment", "required": false}
+  ]
+}
